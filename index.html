@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3ecdc">
+  <title>活用道場 — 古文の活用表</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23b23a2b'/><path d='M7 9h18M7 16h18M7 23h18M12 6v20M22 6v20' stroke='%23fbf6ea' stroke-width='2'/></svg>">
+  <script type="module" crossorigin src="./assets/index-D464U8hI.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DMrwMj2e.css">
+</head>
+<body>
+  <main id="home">
+    <h1>活用道場</h1>
+    <p class="lead">古文の活用表を、テンポよくうめて覚える</p>
+    <div class="seg" id="levels">
+      <button data-partial="1">穴うめ（3マス）</button>
+      <button data-partial="0">全部うめる</button>
+    </div>
+    <button class="primary" id="startBtn">おまかせ稽古（5つの表）</button>
+    <button class="sub" id="reviewBtn">にがて直し</button>
+    <button class="sub" id="zukanBtn">活用図鑑・表を選ぶ</button>
+    <label class="check"><input type="checkbox" id="sound"> 音を出す</label>
+  </main>
+
+  <main id="play" hidden>
+    <header>
+      <button class="link" id="quitBtn">やめる</button>
+      <span id="progress"></span>
+      <span id="combo"></span>
+    </header>
+    <h2 id="title"></h2>
+    <p class="word" id="word"></p>
+    <div id="grid" class="grid"></div>
+    <p id="prompt" class="prompt"></p>
+    <div id="choices" class="choices"></div>
+    <div id="after" class="after" hidden>
+      <p id="note" class="note"></p>
+      <button class="sub" id="chantBtn">声で唱える</button>
+      <button class="primary" id="nextBtn">次へ</button>
+    </div>
+  </main>
+
+  <main id="result" hidden>
+    <h2>稽古おわり</h2>
+    <p class="score" id="score"></p>
+    <p id="summary"></p>
+    <p id="missed" class="note"></p>
+    <button class="primary" id="againBtn">もう一度</button>
+    <button class="sub" id="homeBtn">はじめにもどる</button>
+  </main>
+
+  <main id="zukan" hidden>
+    <header><button class="link" id="backBtn">もどる</button></header>
+    <h2>活用図鑑</h2>
+    <p class="legend"><i class="new"></i>まだ <i class="weak"></i>にがて <i class="half"></i>覚えかけ <i class="done"></i>覚えた</p>
+    <div id="list"></div>
+  </main>
+
+  <dialog id="detail">
+    <h2 id="dTitle"></h2>
+    <div id="dTables"></div>
+    <p id="dNote" class="note"></p>
+    <button class="primary" id="dStart">この表を稽古する</button>
+    <form method="dialog"><button class="sub">閉じる</button></form>
+  </dialog>
+</body>
+</html>
