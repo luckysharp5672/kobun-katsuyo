@@ -54,3 +54,5 @@ dialog section { margin: 12px 0; }
 dialog .word { margin-bottom: 6px; }
 dialog button { width: 100%; margin-top: 8px; }
 @media (max-height: 700px) { main { gap: 8px; padding-top: 4px; } .cell { min-height: 34px; } .choices button { min-height: 52px; } h1 { margin-top: 8px; } }
+.home-link { align-self: flex-start; color: var(--sub); text-decoration: none; font-size: 14px; padding: 6px 0; }
+h1 { margin-top: 12px; }
